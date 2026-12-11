@@ -3,6 +3,7 @@
 
 function obtenerNombre() {
     let nombre = "Hugo Mata"
+    return nombre
 }
 
 // No modificar.
